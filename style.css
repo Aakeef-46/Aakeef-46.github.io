@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #05140E;
+    background-image: url('image\\portfol.jpg.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+}
+.navbar{
+    background-color: transparent;
+    border:1px solid rgba(46, 242, 160, 0.22);
+    padding:10px;
+}
+.navbar nav{
+    display:flex;
+    justify-content:space-around;
+}
+.navbar a{
+    color:#2EF2A0;
+    text-decoration:none;
+    font-size:20px;
+}
+h1{
+    text-align:center;
+}
